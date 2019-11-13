@@ -6,4 +6,4 @@
 Chromeでしか作動しません。
 
 ### 診断結果
-[こちら]　Results
+[こちら](Results)
